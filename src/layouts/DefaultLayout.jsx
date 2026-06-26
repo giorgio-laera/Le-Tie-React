@@ -1,10 +1,11 @@
 import { Outlet } from "react-router-dom";
+import NavBar from "../Components/NavBar";
 
 function DefaultLayout(){
     return <>
      <header>
 
-     <h1>layout6</h1>
+     <NavBar/>
      </header>
 
 <main>
