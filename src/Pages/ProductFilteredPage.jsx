@@ -23,7 +23,15 @@ axios.get(baseApiUrl).then(response=>{
 .catch(error=>{console.error(error.message)})
 },[category])
 console.log(productsFiltered)
+if (productsFiltered?.length >0) {
     return <div className="d-flex flex-wrap gap-3 justify-content-center">
+        
         {productsFiltered.map((product,i)=> <ProductCard key={i} product={product}/>)}
     </div>
+}else{
+    return <div className="d-flex flex-wrap gap-3 justify-content-center">
+         <h1>Non ci sono prodotti disponibili per {category}</h1>
+        </div>
+}
+ 
 }export default ProductFilteredPage;

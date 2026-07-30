@@ -13,7 +13,7 @@ return <div className=' container d-flex gap-2'>
  <h2>Le Tie</h2>
  <div className="ms-3">
     <NavLink className="navbar-brand" to={`/`}>Home</NavLink>
-    <NavLink className="navbar-brand" to={`/products`}>Poducts</NavLink>
+    <NavLink className="navbar-brand" to={`/products`}>Products</NavLink>
    
  </div>
 
