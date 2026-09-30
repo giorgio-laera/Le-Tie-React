@@ -1,16 +1,30 @@
-# React + Vite
+# Le Tie - Street Food Menu (Client Side) 🍔🍟
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the frontend repository of **Le Tie**, a responsive web application designed for a street-food restaurant menu. This side of the application provides an intuitive, fast, and visually clean user experience for customers exploring the menu.
 
-Currently, two official plugins are available:
+🔄 **Server Repository:** [Inserisci qui il link alla repo del Server]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
+- **Dynamic Menu Display:** Customers can browse all available street-food items in real-time.
+- **Category Filtering:** A smooth filter system allowing users to sort products by categories (e.g., Burgers, Drinks, Sides) for a faster choice.
+- **Responsive Design:** Optimized entirely with Bootstrap to ensure a seamless ordering experience across all mobile and desktop devices.
 
-## React Compiler
+## 🛠️ Tech Stack
+- **Frontend Framework:** React.js (JavaScript)
+- **Styling & UI Components:** Bootstrap 5
+- **API Fetching:** Fetch API / Axios
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📦 Installation & Setup
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm start
+   ```
